@@ -1,4 +1,4 @@
-# 🎲 Juegos de Puter para PortMaster
+# 🎲 Juegos de HeyPuter para PortMaster
 
 Dos clásicos libres de [HeyPuter/everything](https://github.com/HeyPuter/everything)
 (MIT), rehechos nativos en LÖVE para consolas PortMaster: interfaz
@@ -6,15 +6,15 @@ nueva en español a 640×480, todo con mando, offline, sin cuentas ni
 nube. La lógica de cada juego está traducida a Lua desde el original
 y validada contra sus tests.
 
-| ♟️ Ajedrez de Puter v1.2 |  |  |
+| ♟️ Ajedrez de HeyPuter v1.2 |  |  |
 |---|---|---|
 | [![Portada ajedrez](screenshots/ajedrez-portada.png)](screenshots/ajedrez-portada.png) | [![Partida ajedrez](screenshots/ajedrez-partida.png)](screenshots/ajedrez-partida.png) | [![Menú ajedrez](screenshots/ajedrez-menu.png)](screenshots/ajedrez-menu.png) |
-| 🃏 Solitario de Puter v1 |  |  |
+| 🃏 Solitario de HeyPuter v1 |  |  |
 | [![Portada solitario](screenshots/solitario-portada.png)](screenshots/solitario-portada.png) | [![Klondike](screenshots/solitario-klondike.png)](screenshots/solitario-klondike.png) | [![Spider](screenshots/solitario-spider.png)](screenshots/solitario-spider.png) |
 
 Capturas reales de los ports en ejecución.
 
-## ♟️ Ajedrez de Puter v1.2
+## ♟️ Ajedrez de HeyPuter v1.2
 
 Contra la máquina en tres niveles (fácil, medio y difícil), dos
 jugadores en la misma consola o **LAN entre dos consolas** en la
@@ -34,7 +34,7 @@ Controles: cruceta/stick cursor · **A** elegir y mover · **B**
 cancelar · **X** deshacer · **Y** girar tablero · **L/R** opción en
 menús · **Start** pausa · **Select+Start** salir.
 
-## 🃏 Solitario de Puter v1
+## 🃏 Solitario de HeyPuter v1
 
 Siete modos: Klondike robando 1 —el de toda la vida— y robando 3,
 puntuación Vegas con banca persistente y Spider de 1, 2 y 4 palos.
