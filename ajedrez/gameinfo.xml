@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+  <game>
+    <path>./PuterChess.sh</path>
+    <name>Ajedrez de Puter</name>
+    <desc>Ajedrez libre de Puter con interfaz nativa en español: tres niveles contra la máquina, dos jugadores local, reloj opcional y partida guardada. POC v1.</desc>
+    <releasedate>20261227T000000</releasedate>
+    <developer>Puter</developer>
+    <publisher>Port</publisher>
+    <genre>Board</genre>
+    <image>./puterchess/cover.png</image>
+  </game>
+</gameList>

@@ -1,0 +1,29 @@
+{
+  "version": 4,
+  "name": "puterchess-portmaster-v1.2.zip",
+  "items": [
+    "PuterChess.sh",
+    "puterchess"
+  ],
+  "items_opt": [],
+  "attr": {
+    "title": "Ajedrez de Puter",
+    "desc": "Ajedrez libre de Puter con interfaz nativa en español para consola: contra la máquina en tres niveles (fácil, medio y difícil), dos jugadores en local o LAN entre dos consolas en la misma Wi-Fi (descubrimiento automático o por IP, tablas, rendición y revancha). Reloj configurable con incremento (sin reloj, 1+0 a 15+10), historial SAN persistente, piezas capturadas, exportación PGN a puterchess/partidas/ y reproducción de partidas guardadas. Motor e IA de HeyPuter/everything (MIT) traducidos a Lua, piezas Cburnett CC BY-SA 3.0. v1.2: menú sin solapes, 6 temas de tablero y 5 estilos de piezas elegibles con vista previa y ajustes persistentes. LAN pendiente de confirmar entre dos consolas reales.",
+    "inst": "Listo para jugar. Cruceta/stick cursor, A elegir pieza y mover (destinos legales marcados), B cancelar, X deshacer, Y girar tablero, Start pausa, Select+Start salir. En menús L/R cambia la opción. LAN: una consola crea la partida y la otra se une en la misma Wi-Fi.",
+    "genres": [
+      "board",
+      "strategy"
+    ],
+    "porter": [
+      "Smok"
+    ],
+    "image": {},
+    "rtr": true,
+    "runtime": null,
+    "reqs": [],
+    "arch": [
+      "aarch64",
+      "x86_64"
+    ]
+  }
+}
